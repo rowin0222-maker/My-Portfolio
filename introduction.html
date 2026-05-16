@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rowin P. Alan | Portfolio</title> 
+        <link rel="icon" href="favicon.ico" type="image/x-icon"> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <meta name="description" content="Rowin P. Alan - Aspiring Software Developer Portfolio showcasing projects, skills, and contact information.">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f9;
+            background: url("giphy.gif") no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        header {
+            background: transparent; /* completely see-through */
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            animation: fadeInDown 1.5s ease;
+            position: relative;
+            z-index: 10;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+        }
+        header p {
+            margin-top: 5px;
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+        }
+        section {
+            padding: 2rem;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #6c63ff;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transform: translateY(20px);
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .card:nth-child(2) { animation-delay: 0.3s; }
+        .card:nth-child(3) { animation-delay: 0.6s; }
+        .card:nth-child(4) { animation-delay: 0.9s; }
+        .resume-btn {
+            display: block;
+            margin: 20px auto;
+            text-align: center;
+            background: #6c63ff;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .resume-btn:hover {
+            background: #5548d6;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #222;
+            color: white;
+            margin-top: 2rem;
+            animation: fadeIn 2s ease;
+        }
+        /* Animations */
+        @keyframes fadeInDown {
+            from { transform: translateY(-30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideRight {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        .slide-right {
+            animation: slideRight 1s ease forwards
+        }
+        .dark-mode {
+            background: #1e1e1e;
+            color: white;
+            background: url("tenor.gif") no-repeat center center fixed; /*Dark mode GIF */
+            background-size: cover;
+        }
+        .dark-mode header,
+        .dark-mode footer {
+            background: transparent !important;
+        }
+        .dark-mode .card {
+            background: #2c2c2c;
+            color: white;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3); /* Darkens the GIF */
+            z-index: -1; /* Keeps it behind content */
+        }
+
+        nav {
+            background: transparent; /* completely see-through */
+            padding: 10px;
+            text-align: center;
+            position: relative
+            z-index: 10;
+        }
+        #contact .card {
+            max-width: 500px; /* limits card width */
+            margin: 0 auto; /* centers it */
+            padding: 20px;
+            text-align: left;
+        }
+
+        #contact form input,
+        #contact form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        #contact form button {
+            display: block;
+            margin: 10px auto 0 auto; /* centers button */
+        }
+
+        #toggle-theme {
+            background: #6c63ff;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+            transition: background 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <nav>
+        <a href="#about" style="color:white; margin:0 15px; text-decoration:none;">About</a>
+        <a href="#skills" style="color:white; margin:0 15px; text-decoration:none;">Skills</a>
+        <a href="#projects" style="color:white; margin:0 15px; text-decoration:none;">Projects</a>
+        <a href="#contact" style="color:white; margin:0 15px; text-decoration:none;">Contact</a>
+    </nav>
+
+    <header>
+        <h1>Rowin P. Alan</h1>
+        <p>Aspiring Software Developer | Tech Enthusiast</p>
+    </header>
+
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div style="text-align:center;">
+            <img src="3339.jpg" alt="Rowin P. Alan" class="slide-right" style="width:200px; border-radius:10px; margin-bottom:20px;">
+        </div>
+        <div class="card">
+            <p>Hello! My name is <strong>Rowin P. Alan.</strong> I graduated from AMA Computer College Lucena, where I earned my Bachelor of Science in Information Technology. 
+            I’m passionate about creating smart and user-friendly applications that make everyday life easier. My main interests lie in web development, automation, and system design. 
+            I enjoy learning new technologies, solving problems through code, and continuously improving my skills to become a professional full-stack developer in the near future.</p>
+        </div>
+    </section>
+
+    <section id ="skills">
+        <h2>Skills</h2>
+        <div class="card">
+            <ul>
+                <li>HTML/CSS ⭐⭐⭐⭐☆, JavaScript ⭐⭐⭐☆☆</li>
+                <li>Python, Django ⭐⭐⭐⭐☆</li>
+                <li>Database: PostgreSQL, MySQL</li>
+                <li>Version Control: Git, GitHub</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2> 
+        <div class="card">
+            <p><strong>Transaction Management System</strong></p>
+            <img src="Screenshot 2025-08-24 094116.png" alt="Screenshot of Transaction Management System project" style="width:100%; border-radius:8px; margin-bottom:10px;">
+            <p>A web app for managing stock, sales, and forecasts. Built with Django and PostgreSQL.</p>
+
+            <a href="https://github.com/rowin0222-maker/Seasonal_Insight-System-1-Render-" target="_blank" class="resume-btn">See More Projects</a>
+
+            <p><strong>Barcode Scanner</strong></p>
+            <img src="Screenshot 2025-09-02 123334.png" alt="Screenshot of Transaction Management System project" style="width:100%; border-radius:8px; margin-bottom:10px;">
+            <p>A simple web-based barcode product scanner with a modern UI.</p>
+
+            <p><strong>Recover Messages — Prototype UI</strong></p>
+            <img src="Screenshot 2025-09-28 115335.png" alt="Screenshot of Recover Messages — Prototype UI Project" style="width:100%; border-radius:8px; margin-bottom:10px;">
+            <p>A web app for recovering deleted or unsent messages from platforms like Messenger, WhatsApp, or SMS. Built using HTML, CSS, and JavaScript.</p>
+
+            <p><strong>Design and Development of TimeMaster: A Smart Time Management and Scheduling Web Application</strong></p>
+            <img src="Screenshot 2025-10-25 190553.png" alt="Screenshot of Recover Messages — Prototype UI Project" style="width:100%; border-radius:8px; margin-bottom:10px;">
+            <p>A web-based system for organizing tasks, managing schedules, and tracking productivity. Built using HTML, CSS, JavaScript, and Flask.</p>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <h2>Certificates</h2>
+        <div class="card">
+            <p><strong>Certificate:</strong> C++ Essentials </p>
+            <img src="C++ Essentials.png" alt="C++ Certificate" style="width:100%; border-radius:8px; margin:10px 0;">
+
+            <p><strong>Certificate:</strong> DevNet Associate </p>
+            <img src="DevNet Associate.png" alt="DevNet Associate Certificate" style="width:100%; border-radius:8px; margin:10px 0;">
+
+            <p><strong>Certificate:</strong> Cybersecurity Essentials </p>
+            <img src="Cybersecurity Essentials.png" alt="Cybersecurity Certificate" style="width:100%; border-radius:8px; margin:10px 0;">
+
+            <p><strong>Certificate:</strong> CCNAv7: Enterprise Networking, Security and Automation </p>
+            <img src="CCNAv7 Enterprise Networking, Security and Automation.png" alt="CCNAv7: Enterprise Networking, Security and Automation" style="width:100%; border-radius:8px; margin:10px 0;">
+
+            <p><strong>Certificate:</strong> CCNAv7: Switching, Routing, and Wireless Essentials </p>
+            <img src="CCNAv7 Switching, Routing, and Wireless Essentials.png" alt="CCNAv7: Switching, Routing, and Wireless Essentials" style="width:100%; border-radius:8px; margin:10px 0;">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+            <form action="mailto:rowin0222@gmail.com" method="POST" enctype="text/plain">
+                <label>Name:</label><br>
+                <input type="text" name="name" required style="width:100%; padding:8px; margin:5px 0;"><br>
+                <label>Email:</label><br>
+                <input type="email" name="email" required style="width:100%; padding:8px; margin:5px 0;"><br>
+                <label>Message:</label><br>
+                <textarea name="message" rows="4" required style="width:100%; padding:8px; margin:5px 0;"></textarea><br>
+                <button type="submit" class="resume-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Rowin P. Alan. All rights reserved.</p>
+    </footer>
+
+    <button id="toggle-theme" style="position:fixed; top:20px; right:20px; padding:10px; border:none; border-radius:6px; background:#6c63ff; color:white; cursor:pointer;">
+        <i id="theme-icon" class="fas fa-sun"></i>
+    </button>
+
+    <script>
+        const themeIcon = document.getElementById("theme-icon");
+        const toggleBtn = document.getElementById("toggle-theme");
+        const body = document.body;
+
+        // Apply saved theme on page load
+        if (localStorage.getItem("theme") === "dark") {
+            body.classList.add("dark-mode");
+            themeIcon.classList.remove("fa-sun");
+            themeIcon.classList.add("fa-moon");
+        }
+
+        toggleBtn.addEventListener("click", () => {
+            body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                localStorage.setItem("theme", "dark");
+                themeIcon.classList.remove("fa-sun");
+                themeIcon.classList.add("fa-moon");
+            } else {
+                localStorage.setItem("theme", "light");
+                themeIcon.classList.remove("fa-moon");
+                themeIcon.classList.add("fa-sun");
+            }
+        });
+
+        const backToTop = document.getElementById("back-to-top");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
+        });
+
+        document.addEventListener("DOMContentLoaded", function() {
+            const slideElements = document.querySelectorAll('.slide-right');
+
+            function checkScroll() {
+                slideElements.forEach(el => {
+                    const position = el.getBoundingClientRect().top
+                    if (position < window.innerHeight - 100) {
+                        el.style.animationPlayState = 'running';
+                    }
+                });
+            }
+
+            slideElements.forEach(el => {
+                el.style.animationPlayState = 'paused';
+            });
+
+            window.addEventListener('scroll', checkScroll);
+            checkScroll();
+        });
+    </script>
+      <!-- Back-to-Top Button -->
+       <button onclick="window.scrollTo({top:0, behavior:'smooth'})" style="display:none; position:fixed; bottom:20px; right:20px; background:#6c63ff; color:white; border:none; padding:10px 15px; border-radius:50%; font-size:18px; cursor:pointer;">
+        ↑
+       </button>
+
+</body>
+</html>
